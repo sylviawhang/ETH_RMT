@@ -15,7 +15,7 @@ import numpy as np
 import matplotlib.pyplot as plt
 
 from diagnostics import unfold, sff_curves
-from xxz_validation import sff_spectra, SFF_DELTA_RANGE, SFF_SAMPLES
+from helper_scripts.xxz_validation import sff_spectra, SFF_DELTA_RANGE, SFF_SAMPLES
 import validation_plots as vp
 
 PER_SAMPLE = 4  # sectors per Hamiltonian

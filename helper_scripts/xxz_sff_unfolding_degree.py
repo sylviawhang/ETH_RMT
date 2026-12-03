@@ -8,8 +8,8 @@ Run after xxz_validation.py has cached the SFF spectra: python xxz_sff_unfolding
 """
 import matplotlib.pyplot as plt
 
-from xxz_validation import sff_spectra, SFF_L
-from xxz_sff_integrable_check import binned, early_deviation, EARLY
+from helper_scripts.xxz_validation import sff_spectra, SFF_L
+from helper_scripts.xxz_sff_integrable_check import binned, early_deviation, EARLY
 import validation_plots as vp
 
 # Degree 9 (used everywhere else) in the main xxz_sff.png colour; the other two in light and dark green.
